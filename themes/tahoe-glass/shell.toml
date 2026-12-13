@@ -1,0 +1,46 @@
+[bar]
+background = "#F5F7FC"
+background-alpha = 0.32
+text = "#FFFFFF"
+active = "#FFFFFF"
+size-horizontal = 28
+scale-with-font = false
+
+[popups]
+background = "#F5F5F7"
+background-alpha = 0.90
+text = "#202124"
+border = "#FFFFFF"
+border-alpha = 0.42
+border-width = 1
+
+[menu]
+background = "#F5F5F7"
+background-alpha = 0.93
+text = "#202124"
+border = "#FFFFFF"
+border-alpha = 0.5
+scrim-alpha = 0.0
+
+[launcher]
+background = "#F5F5F7"
+background-alpha = 0.93
+text = "#202124"
+scrim-alpha = 0.0
+
+[notifications]
+background = "#F5F5F7"
+background-alpha = 0.94
+text = "#202124"
+border-alpha = 0.35
+
+[tooltip]
+background = "#F5F5F7"
+background-alpha = 0.96
+text = "#202124"
+
+[controls]
+normal-fill-alpha = 0.035
+hover-cursor-fill-alpha = 0.10
+selected-fill-alpha = 0.15
+pressed-fill-alpha = 0.18

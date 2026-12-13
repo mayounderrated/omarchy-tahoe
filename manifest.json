@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mayounderrated.tahoe",
+  "name": "Tahoe Desktop",
+  "version": "1.0.0",
+  "author": "mayounderrated",
+  "description": "A customizable macOS-inspired desktop menu for Omarchy, with optional glass Dock and lock-screen design.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Tahoe Desktop",
+    "description": "Desktop, window and Control Center menu",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mayounderrated/omarchy-tahoe"
+}
